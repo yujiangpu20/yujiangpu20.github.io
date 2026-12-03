@@ -204,6 +204,8 @@ screen and (min-width: 480px) {
 }
 
 .publications ol.bibliography li .teaser {
+  box-sizing: border-box;
+  background-color: #fff;
   border-radius: 8px;
   box-shadow: 3px 3px 6px #888;
   height: 123px;
@@ -211,5 +213,7 @@ screen and (min-width: 480px) {
   margin-top: 5px;
   margin-left: 5px;
   margin-bottom: 5px;
-  object-fit: cover;
+  /* Leave room above the figure for the venue badge. */
+  padding: 25px 6px 6px;
+  object-fit: contain;
 }
