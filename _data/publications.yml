@@ -23,7 +23,7 @@
       venue: 'Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Dec. 2026.'
       links:
         - label: Paper
-          url: https://openreview.net/pdf?id=KxBQdkTg2q
+          url: https://arxiv.org/pdf/2612.02684
         - label: Project
           url: https://yujiangpu20.github.io/logicdirector/
         - label: Code
