@@ -120,3 +120,18 @@
           url: assets/files/neurocom.pdf
         - label: BibTeX
           url: assets/files/neuro.bib
+- category: Preprints
+  entries:
+    - title: 'StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models'
+      url: https://dicomsky.github.io/projects/stairvla/
+      image: assets/img/stairvla_framework.png
+      badge: arXiv'26
+      authors: 'Shangyuan Yuan, Xinda Qi, <strong>Yujiang Pu</strong>, Wenliang Guo, Xiaobo Tan'
+      venue: 'arXiv preprint, Oct. 2026.'
+      links:
+        - label: Paper
+          url: https://arxiv.org/pdf/2610.07756
+        - label: Project
+          url: https://dicomsky.github.io/projects/stairvla/
+        - label: Code
+          url: https://github.com/Dicomsky/StairVLA
