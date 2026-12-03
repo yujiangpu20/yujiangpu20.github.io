@@ -4,7 +4,7 @@ I'm a Ph.D. student (2023-) in the <a href="https://www.cse.msu.edu/" target="_b
 
 I work in **computer vision** and **machine learning**. My research goal is to build visual systems that **perceive**, **predict**, and **interact** in complex environments. My current research interests include:
 <ul style="margin:0 0 20px;">
-  <li><strong>Multimodal LLMs and Agents:</strong> Visual understanding and post-training for multimodal large language models (MLLMs), with a focus on tool-using agents for tasks such as image editing.</li>
+  <li><strong>Multimodal Agents:</strong> Visual understanding and post-training for multimodal large language models (MLLMs), with a focus on tool-using agents for tasks such as image editing.</li>
   <li><strong>Controllable Video and Image Generation:</strong> Developing controllable frameworks for image synthesis and text- or image-conditioned video generation, with interests in test-time optimization, compositional generation, and structured control.</li>
   <li><strong>Video Understanding:</strong> Leveraging foundations in action recognition and temporal grounding to interpret long-range event dynamics and detect anomalies in videos.</li>
 </ul>
