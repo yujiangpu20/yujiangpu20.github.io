@@ -4,7 +4,7 @@
       url: https://dicomsky.github.io/projects/stairvla/
       image: assets/img/stairvla_framework.png
       badge: arXiv 2026
-      authors: 'Shangyuan Yuan, Xinda Qi, <strong>Yujiang Pu</strong>, Wenliang Guo, Xiaobo Tan'
+      authors: 'Shangyuan Yuan, Xinda Qi, <strong class="publication-self">Yujiang Pu</strong>, Wenliang Guo, Xiaobo Tan'
       venue: 'arXiv preprint, Oct. 2026.'
       links:
         - label: Paper
@@ -19,7 +19,7 @@
       url: https://yujiangpu20.github.io/logicdirector/
       image: assets/img/logicdirector_framework.png
       badge: NeurIPS 2026
-      authors: '<strong>Yujiang Pu</strong>, Zixu Cheng, Shaogang Gong, Handong Zhao,<br>Yu Kong'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Zixu Cheng, Shaogang Gong, Handong Zhao,<br>Yu Kong'
       venue: 'Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Dec. 2026.'
       links:
         - label: Paper
@@ -30,9 +30,9 @@
           url: https://github.com/actionlab-cv/LogicDirector
     - title: 'NoisEasier: Test-Time Noise Optimization for Text-to-Video Generation'
       url: https://yujiangpu20.github.io/noiseasier/
-      image: assets/img/noiseasier_framework.png
+      image: assets/img/noiseasier_framework.png?v=2
       badge: ECCV 2026
-      authors: '<strong>Yujiang Pu</strong>, and Yu Kong'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, and Yu Kong'
       venue: 'European Conference on Computer Vision<strong>(ECCV)</strong>, Sep. 2026.'
       links:
         - label: Paper
@@ -43,9 +43,9 @@
           url: https://github.com/actionlab-cv/NoisEasier
     - title: Procedural Mistake Detection via Action Effect Modeling
       url: https://wenliangguo.github.io/Mistake_Detection/
-      image: assets/img/AEM.png
+      image: assets/img/AEM.png?v=2
       badge: ICLR 2026
-      authors: 'Wenliang Guo, <strong>Yujiang Pu</strong>, Yu Kong'
+      authors: 'Wenliang Guo, <strong class="publication-self">Yujiang Pu</strong>, Yu Kong'
       venue: 'International Conference on Learning Representations (ICLR), Apr. 2026.'
       links:
         - label: Paper
@@ -56,9 +56,9 @@
           url: https://github.com/WenliangGuo/AEM
     - title: 'Show Me: Unifying Instructional Image and Video Generation with Diffusion Models'
       url: https://yujiangpu20.github.io/showme/
-      image: assets/img/showme.png
+      image: assets/img/showme.png?v=2
       badge: WACV 2026
-      authors: '<strong>Yujiang Pu</strong>, Zhanbo Huang, Vishnu Boddeti, Yu Kong'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Zhanbo Huang, Vishnu Boddeti, Yu Kong'
       venue: 'Winter Conference on Applications of Computer Vision (WACV), Mar. 2026.'
       links:
         - label: Paper
@@ -69,9 +69,9 @@
           url: https://github.com/yujiangpu20/ShowMe-master
     - title: 'SHINE: Saliency-aware HIerarchical NEgative Ranking for Compositional Temporal Grounding'
       url: https://arxiv.org/abs/2407.05118
-      image: assets/img/CFSR.png
+      image: assets/img/CFSR.png?v=2
       badge: ECCV 2024
-      authors: '<strong>Yujiang Pu*</strong>, Zixu Cheng*, Shaogang Gong, Parisa Kordjamshidi, Yu Kong (* Equal Contribution)'
+      authors: '<strong><span class="publication-self">Yujiang Pu</span>*</strong>, Zixu Cheng*, Shaogang Gong, Parisa Kordjamshidi, Yu Kong (* Equal Contribution)'
       venue: 'European Conference on Computer Vision<strong>(ECCV)</strong>, Jul. 2024.'
       links:
         - label: Paper
@@ -84,7 +84,7 @@
       url: https://ieeexplore.ieee.org/abstract/document/9859718
       image: assets/img/DDL.jpeg
       badge: ICME 2022
-      authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Xiaoyu Wu'
       venue: 'IEEE International Conference on Multimedia and Expo<strong>(ICME)</strong>, Jul. 2022.'
       links:
         - label: Paper
@@ -100,7 +100,7 @@
       url: https://ieeexplore.ieee.org/abstract/document/9712793
       image: assets/img/cma_la.png
       badge: ICCECE 2022
-      authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Xiaoyu Wu'
       venue: 'International Conference on Consumer Electronics and Computer Engineering<strong>(ICCECE)</strong>, Jan. 2022.'
       links:
         - label: Paper
@@ -115,7 +115,7 @@
       url: https://arxiv.org/pdf/2306.14451
       image: assets/img/PEL.png
       badge: IEEE TIP 2024
-      authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu, Lulu Yang, Shengjin Wang'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Xiaoyu Wu, Lulu Yang, Shengjin Wang'
       venue: 'IEEE Transactions on Image Processing <strong>(T-IP)</strong>, Aug. 2024.'
       links:
         - label: Paper
@@ -128,7 +128,7 @@
       url: https://www.sciencedirect.com/science/article/abs/pii/S0925231222011833
       image: assets/img/neuro.jpg
       badge: Neurocomputing 2022
-      authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu, Shengjin Wang, Yuming Huang, Zihao Liu, Chaonan Gu'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Xiaoyu Wu, Shengjin Wang, Yuming Huang, Zihao Liu, Chaonan Gu'
       venue: 'Neurocomputing <strong>(NC)</strong>, Dec. 2022.'
       links:
         - label: Paper

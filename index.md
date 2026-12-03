@@ -8,7 +8,7 @@ layout: homepage
 
 {% include sections/publications.html %}
 
-{% include sections/honors.md %}
+{% include sections/work-experience.html %}
 
 {% include sections/services.md %}
 

@@ -1,35 +1,31 @@
-<h2 id="publications" style="margin: 30px 0px -15px;">Selected Publications</h2>
+<h2 id="publications">Selected Publications</h2>
 
 <div class="publications">
-  <ol class="bibliography">
-    {% for group in site.data.publications %}
-    <h3 style="margin:10px 10px 10px 20px;"><strong>{{ group.category }}</strong></h3>
-
+  {% for group in site.data.publications %}
+  <div class="publication-group">
+    <h3><strong>{{ group.category }}</strong></h3>
+    <ol class="bibliography">
       {% for publication in group.entries %}
-      <li>
-        <div class="pub-row">
-          <div class="col-sm-3 publication-thumbnail-cell">
-            <div class="publication-thumbnail">
-              <div class="publication-venue">{{ publication.badge }}</div>
-              <img src="{{ publication.image }}" class="teaser" alt="">
-            </div>
-          </div>
+      <li class="pub-row">
+        <div class="publication-thumbnail">
+          <div class="publication-venue">{{ publication.badge }}</div>
+          <img src="{{ publication.image }}" class="teaser" alt="">
+        </div>
 
-          <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-            <div class="title"><a href="{{ publication.url }}">{{ publication.title }}</a></div>
-            <div class="author">{{ publication.authors }}</div>
-            <div class="periodical"><em>{{ publication.venue }}</em></div>
-            <div class="links">
-              {% for link in publication.links %}
-              <a href="{{ link.url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">{{ link.label }}</a>
-              {% endfor %}
-              {% if publication.note %}<strong><i style="color:#045429">{{ publication.note }}</i></strong>{% endif %}
-            </div>
+        <div class="publication-details">
+          <div class="title"><a href="{{ publication.url }}">{{ publication.title }}</a></div>
+          <div class="author">{{ publication.authors }}</div>
+          <div class="periodical"><em>{{ publication.venue }}</em></div>
+          <div class="links">
+            {% for link in publication.links %}
+            <a href="{{ link.url }}" class="btn" target="_blank" rel="noopener">{{ link.label }}</a>
+            {% endfor %}
+            {% if publication.note %}<strong><i style="color:#045429">{{ publication.note }}</i></strong>{% endif %}
           </div>
         </div>
       </li>
       {% endfor %}
-    {% endfor %}
-    <br>
-  </ol>
+    </ol>
+  </div>
+  {% endfor %}
 </div>
