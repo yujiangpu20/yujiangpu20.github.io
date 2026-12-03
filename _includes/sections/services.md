@@ -17,7 +17,7 @@
 <ul style="margin:0 0 20px;">
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83" target="_blank"> IEEE Transactions on Image Processing </a></li>
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046" target="_blank"> IEEE Transactions on Multimedia </a></li>
-  <li><a href="https://dl.acm.org/journal/tomm" target="_blank" rel="noopener">ACM Transactions on Multimedia Computing, Communications, and Applications (ACM TOMM)</a></li>
+  <li><a href="https://dl.acm.org/journal/tomm" target="_blank" rel="noopener">ACM Transactions on Multimedia Computing, Communications, and Applications</a></li>
   <li><a href="https://dl.acm.org/journal/csur" target="_blank"> ACM Computing Surveys </a></li>
   <li><a href="https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation" target="_blank"> Journal of Visual Communication and Image Representation </a></li>
 </ul>
