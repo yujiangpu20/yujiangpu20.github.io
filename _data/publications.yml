@@ -7,8 +7,12 @@
       authors: '<strong>Yujiang Pu</strong>, Zixu Cheng, Shaogang Gong, Handong Zhao,<br>Yu Kong'
       venue: 'Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Dec. 2026.'
       links:
+        - label: Paper
+          url: https://openreview.net/pdf?id=KxBQdkTg2q
         - label: Project
           url: https://yujiangpu20.github.io/logicdirector/
+        - label: Code
+          url: https://github.com/actionlab-cv/LogicDirector
     - title: 'NoisEasier: Test-Time Noise Optimization for Text-to-Video Generation'
       url: https://yujiangpu20.github.io/noiseasier/
       image: assets/img/noiseasier_framework.png
