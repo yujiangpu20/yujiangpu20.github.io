@@ -3,7 +3,7 @@
     - title: 'StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models'
       url: https://dicomsky.github.io/projects/stairvla/
       image: assets/img/stairvla_framework.png
-      badge: arXiv'26
+      badge: arXiv 2026
       authors: 'Shangyuan Yuan, Xinda Qi, <strong>Yujiang Pu</strong>, Wenliang Guo, Xiaobo Tan'
       venue: 'arXiv preprint, Oct. 2026.'
       links:
@@ -18,7 +18,7 @@
     - title: 'LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation'
       url: https://yujiangpu20.github.io/logicdirector/
       image: assets/img/logicdirector_framework.png
-      badge: NeurIPS'26
+      badge: NeurIPS 2026
       authors: '<strong>Yujiang Pu</strong>, Zixu Cheng, Shaogang Gong, Handong Zhao,<br>Yu Kong'
       venue: 'Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, Dec. 2026.'
       links:
@@ -31,7 +31,7 @@
     - title: 'NoisEasier: Test-Time Noise Optimization for Text-to-Video Generation'
       url: https://yujiangpu20.github.io/noiseasier/
       image: assets/img/noiseasier_framework.png
-      badge: ECCV'26
+      badge: ECCV 2026
       authors: '<strong>Yujiang Pu</strong>, and Yu Kong'
       venue: 'European Conference on Computer Vision<strong>(ECCV)</strong>, Sep. 2026.'
       links:
@@ -44,7 +44,7 @@
     - title: Procedural Mistake Detection via Action Effect Modeling
       url: https://wenliangguo.github.io/Mistake_Detection/
       image: assets/img/AEM.png
-      badge: ICLR'26
+      badge: ICLR 2026
       authors: 'Wenliang Guo, <strong>Yujiang Pu</strong>, Yu Kong'
       venue: 'International Conference on Learning Representations (ICLR), Apr. 2026.'
       links:
@@ -57,7 +57,7 @@
     - title: 'Show Me: Unifying Instructional Image and Video Generation with Diffusion Models'
       url: https://yujiangpu20.github.io/showme/
       image: assets/img/showme.png
-      badge: WACV'26
+      badge: WACV 2026
       authors: '<strong>Yujiang Pu</strong>, Zhanbo Huang, Vishnu Boddeti, Yu Kong'
       venue: 'Winter Conference on Applications of Computer Vision (WACV), Mar. 2026.'
       links:
@@ -70,7 +70,7 @@
     - title: 'SHINE: Saliency-aware HIerarchical NEgative Ranking for Compositional Temporal Grounding'
       url: https://arxiv.org/abs/2407.05118
       image: assets/img/CFSR.png
-      badge: ECCV'24
+      badge: ECCV 2024
       authors: '<strong>Yujiang Pu*</strong>, Zixu Cheng*, Shaogang Gong, Parisa Kordjamshidi, Yu Kong (* Equal Contribution)'
       venue: 'European Conference on Computer Vision<strong>(ECCV)</strong>, Jul. 2024.'
       links:
@@ -83,7 +83,7 @@
     - title: Locality-Aware Attention Network with Discriminative Dynamics Learning for Weakly Supervised Anomaly Detection
       url: https://ieeexplore.ieee.org/abstract/document/9859718
       image: assets/img/DDL.jpeg
-      badge: ICME'22
+      badge: ICME 2022
       authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu'
       venue: 'IEEE International Conference on Multimedia and Expo<strong>(ICME)</strong>, Jul. 2022.'
       links:
@@ -99,7 +99,7 @@
     - title: Audio-Guided Attention Network for Weakly Supervised Violence Detection
       url: https://ieeexplore.ieee.org/abstract/document/9712793
       image: assets/img/cma_la.png
-      badge: ICCECE'22
+      badge: ICCECE 2022
       authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu'
       venue: 'International Conference on Consumer Electronics and Computer Engineering<strong>(ICCECE)</strong>, Jan. 2022.'
       links:
@@ -114,7 +114,7 @@
     - title: Learning Prompt-Enhanced Context Features for Weakly-Supervised Video Anomaly Detection
       url: https://arxiv.org/pdf/2306.14451
       image: assets/img/PEL.png
-      badge: IEEE TIP
+      badge: IEEE TIP 2024
       authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu, Lulu Yang, Shengjin Wang'
       venue: 'IEEE Transactions on Image Processing <strong>(T-IP)</strong>, Aug. 2024.'
       links:
@@ -127,7 +127,7 @@
     - title: Semantic Multimodal Violence Detection based on Local-to-Global Embedding
       url: https://www.sciencedirect.com/science/article/abs/pii/S0925231222011833
       image: assets/img/neuro.jpg
-      badge: Neurocomputing
+      badge: Neurocomputing 2022
       authors: '<strong>Yujiang Pu</strong>, Xiaoyu Wu, Shengjin Wang, Yuming Huang, Zihao Liu, Chaonan Gu'
       venue: 'Neurocomputing <strong>(NC)</strong>, Dec. 2022.'
       links:

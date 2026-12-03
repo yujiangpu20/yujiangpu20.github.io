@@ -8,9 +8,11 @@
       {% for publication in group.entries %}
       <li>
         <div class="pub-row">
-          <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-            <img src="{{ publication.image }}" class="teaser img-fluid z-depth-1">
-            <abbr class="badge" style="color:#045429">{{ publication.badge }}</abbr>
+          <div class="col-sm-3 publication-thumbnail-cell">
+            <div class="publication-thumbnail">
+              <div class="publication-venue">{{ publication.badge }}</div>
+              <img src="{{ publication.image }}" class="teaser" alt="">
+            </div>
           </div>
 
           <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
