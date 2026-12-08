@@ -1,5 +1,14 @@
 - category: Preprints
   entries:
+    - title: 'SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play'
+      url: https://arxiv.org/abs/2612.11545
+      image: assets/img/spycraft_framework.png
+      badge: arXiv 2026
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Zhixin Shu, Jing Shi, Gang Wu, Qiucheng Wu, Yu Kong, Handong Zhao'
+      venue: 'arXiv preprint, Dec. 2026.'
+      links:
+        - label: Paper
+          url: https://arxiv.org/pdf/2612.11545
     - title: 'StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models'
       url: https://dicomsky.github.io/projects/stairvla/
       image: assets/img/stairvla_framework.png
