@@ -4,7 +4,7 @@
       url: https://arxiv.org/abs/2612.11545
       image: assets/img/spycraft_framework.png
       badge: arXiv 2026
-      authors: '<strong class="publication-self">Yujiang Pu</strong>, Zhixin Shu, Jing Shi, Gang Wu, Qiucheng Wu, Yu Kong, Handong Zhao'
+      authors: '<strong class="publication-self">Yujiang Pu</strong>, Zhixin Shu, Jing Shi, Gang Wu, Qiucheng Wu, Yu Kong,<br>Handong&nbsp;Zhao'
       venue: 'arXiv preprint, Dec. 2026.'
       links:
         - label: Paper
